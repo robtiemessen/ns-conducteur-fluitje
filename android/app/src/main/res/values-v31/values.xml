@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#BFE3F2</item>
+        <item name="android:windowSplashScreenBackground">#003082</item>
+    </style>
+</resources>

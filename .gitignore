@@ -1,0 +1,7 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+xcuserdata/
+__pycache__/
+.DS_Store

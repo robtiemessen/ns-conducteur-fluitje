@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conducteur</string>
+    <string name="hint">Tik op de conducteur</string>
+    <string name="blow">Laat de conducteur fluiten</string>
+    <style name="App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#BFE3F2</item>
+    </style>
+</resources>
